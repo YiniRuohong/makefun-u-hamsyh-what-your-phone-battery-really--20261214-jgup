@@ -1,0 +1,15 @@
+{
+  "name": "makefun-u-hamsyh-what-your-phone-battery-really--20261214-jgup",
+  "version": "1.0.0",
+  "private": true,
+  "description": "3% battery, one notification, nine hours of a lawnmower restoration video.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node main.ts",
+    "check": "node main.ts"
+  },
+  "license": "MIT"
+}
